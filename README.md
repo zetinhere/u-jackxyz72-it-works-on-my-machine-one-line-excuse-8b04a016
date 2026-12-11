@@ -1,5 +1,9 @@
 # It Works on My Machine: One Line Excuse
 
+![make.fun · u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)
+![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/zetinhere/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/zetinhere/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/reward.svg)
+
 make.fun entry for
 [u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016).
 
